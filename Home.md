@@ -1,1 +1,1 @@
-hackerone https://hackerone.com/juno_hacker
+welcome to the secure-swfupload wiki!
